@@ -1,0 +1,120 @@
+## Ollama
+An open-source, multimodal AI model that combines a vision encoder and a large language model to understand and 
+interact with both images and text.  
+
+## Ollama - outside the app (optional - [TODO] cleanup)
+## [Installation](https://gptforwork.com/help/ai-models/custom-endpoints/set-up-ollama-on-macos)
+[Download](https://ollama.com/download) and install Ollama.
+Run Ollama from Applications.
+
+Verify
+```
+$ curl http://localhost:11434
+Ollama is running
+```
+### Install & Run Mistral
+```
+$ ollama list
+NAME    ID    SIZE    MODIFIED
+$ ollama pull mistral
+...
+success
+$ ollama run mistral
+>>> My name is Giri
+ Hello Giri! How can I help you today? Is there a specific question or topic you'd like to discuss or learn about? I'm here to provide information, answer questions, and engage
+in friendly conversation. Let me know if you have any questions related to technology, science, history, or anything else that interests you.
+
+>>> /?     /// Help
+>>> /bye   /// Quit
+$
+$ ollama run deepseek-r1:latest
+```
+Mistral
+Mistral is one of the many [models supported by Ollama](https://ollama.com/search).
+
+The above running mistral won't help Spring Boot error.
+
+## [Spring AI and Ollama](https://spring.io/blog/2024/10/22/leverage-the-power-of-45k-free-hugging-face-models-with-spring-ai-and-ollama)
+
+ERROR
+```
+org.springframework.ai.retry.NonTransientAiException: HTTP 404 - {"error":"model \"mistral\" not found, try pulling it first"}]
+```
+
+The Spring AI Ollama integration can automatically pull unavailable models for both chat completion and embedding models.
+The docker compose will start ollama and Spring boot pulls Mistral the very first time, the pull implicitly runs it too.  
+Add the following properties in application.properties:
+```
+# ollama
+spring.ai.ollama.init.pull-model-strategy=always
+spring.ai.ollama.init.timeout=60s
+spring.ai.ollama.init.max-retries=1
+```
+
+- [Ollama API](https://github.com/ollama/ollama/blob/main/docs/api.md#generate-embeddings)  
+  Examples
+```shell
+
+```
+### [Ollama embeddings](https://docs.spring.io/spring-ai/reference/api/embeddings/ollama-embeddings.html)
+With Ollama you can not only various models locally, but also generated embeddings from them.
+An embedding is a vector (list) of floating point numbers. The distance between two vectors
+measures their relatedness. Small distances suggest high relatedness and large distances suggest
+low relatedness.  
+[Embeddings API](https://github.com/ollama/ollama/blob/main/docs/api.md#generate-embeddings)  
+E.g.
+Check your Docker for Ollama running port (random) 50071:11434. http://localhost:50071/
+```shell
+/// curl
+$ curl http://localhost:50071/api/embed -d '{
+  "model": "mistral",
+  "input": "Why is the sky blue?"
+}'
+
+/// httpie
+$ http POST :50071/api/embed model=mistral input="Why is the sky blue?"
+/// using json block
+$ http POST :50071/api/embed \
+    Content-Type:application/json \
+    <<< '{"model": "mistral", "input": "Why is the sky blue?"}'
+
+```
+
+## Streaming Response
+`ERROR: java.lang.IllegalStateException: No primary or single unique constructor found for interface org.springframework.web.server.ServerWebExchange`
+- You cannot have both web and web-flux dependencies. web-flux `ServerWebExchange` is like web `HttpServletRequest`
+- Generate a response for a given prompt with a provided model. This is a streaming endpoint, so there will be a series
+  of responses. The final response object will include statistics and additional data from the request.
+
+
+
+## Llava
+An open-source, multimodal AI model that combines a vision encoder and a large language model to understand and 
+interact with both images and text.  
+Check once application starts up: http://localhost:11434/api/tags
+
+You should see `llava`:
+```shell
+{
+  "models": [
+    {
+        "name": "llava:latest",
+        "model": "llava:latest",
+        "modified_at": "2025-09-26T23:36:34.674723289Z",
+        "size": 4733363377,
+        "digest": "8dd30f6b0cb19f555f2c7a7ebda861449ea2cc76bf1f44e262931f45fc81d081",
+        "details": {
+          "parent_model": "",
+          "format": "gguf",
+          "family": "llama",
+          "families": [
+            "llama",
+            "clip"
+          ],
+          "parameter_size": "7B",
+          "quantization_level": "Q4_0"
+        }
+    }
+  ]
+}
+```

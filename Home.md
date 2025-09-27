@@ -11,3 +11,15 @@ The capabilities include:
 * [Spring Boot](https://github.com/spring-projects/spring-boot)
 * [Spring Modulith](https://github.com/spring-projects/spring-modulith)
 * [Ollama API](https://github.com/ollama/ollama/blob/main/docs/api.md#generate-a-completion)
+
+# AI Terminology
+[TODO]
+## Model parameters
+Affect response created. Temperature, Top K, Top P, frequency penalty, presence penalty are considered in choosing the next token.
+Maximum token controls the length of the response.
+
+## Context window
+* Context is important
+* Memory
+
+## Tools

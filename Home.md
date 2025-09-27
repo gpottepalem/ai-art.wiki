@@ -7,3 +7,7 @@ The capabilities include:
 *  MCP 
 
 ## Useful links
+* [Spring AI](https://github.com/spring-projects/spring-ai)
+* [Spring Boot](https://github.com/spring-projects/spring-boot)
+* [Spring Modulith](https://github.com/spring-projects/spring-modulith)
+* [Ollama API](https://github.com/ollama/ollama/blob/main/docs/api.md#generate-a-completion)

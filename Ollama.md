@@ -118,3 +118,30 @@ You should see `llava`:
   ]
 }
 ```
+
+## Ollama API Examples
+### `POST /api/generate` - [Generate a completion](https://github.com/ollama/ollama/blob/main/docs/api.md#generate-a-completion)
+Generate a response for a given prompt with a provided model. This is a streaming endpoint, so there will be a series of responses. The final 
+response object will include statistics and additional data from the request.
+
+[Generate API Request Examples](OLLAMA-GENERATE.md)
+
+### `POST /api/chat` - [Generate a chat completion](https://github.com/ollama/ollama/blob/main/docs/api.md#generate-a-chat-completion)
+Generate the next message in a chat with a provided model. This is a streaming endpoint, so there will be a series of 
+responses. Streaming can be disabled using "stream": false. The final response object will include statistics and 
+additional data from the request.
+ - chat messages need to be sent in `messages` array with 'role'.
+ - tool/function calling - list of `tools` can be specified with `type` like `function`
+ - structured output with `formt`
+
+### `POST /api/create` - [Create Model](https://github.com/ollama/ollama/blob/main/docs/api.md#create-a-model)
+### `GET /api/list` - [List Local Models](https://github.com/ollama/ollama/blob/main/docs/api.md#list-local-models)
+`curl http://localhost:11434/api/tags`
+### `POST /api/show` - [Show Model Information](https://github.com/ollama/ollama/blob/main/docs/api.md#show-model-information)
+`curl http://localhost:11434/api/show`
+### `GET /api/ps` - [List Running Models](https://github.com/ollama/ollama/blob/main/docs/api.md#list-running-models)
+`curl http://localhost:11434/api/ps`
+### `GET /api/version` - [Get Ollama Version](https://github.com/ollama/ollama/blob/main/docs/api.md#version)
+`curl http://localhost:11434/api/ps`
+### `POST /api/copy` - [Copy Model](https://github.com/ollama/ollama/blob/main/docs/api.md#copy-a-model)
+### Delete, Pull, Push, [Generate Embeddings](https://github.com/ollama/ollama/blob/main/docs/api.md#generate-embedding),

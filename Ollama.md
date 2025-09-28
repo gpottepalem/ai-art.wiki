@@ -119,6 +119,10 @@ You should see `llava`:
 }
 ```
 
+### Bakllava
+An open-source model by SkunkworksAI that combines the [Mistral 7B](https://mistral.ai/news/announcing-mistral-7b) text generation model with the LLaVA 1.5 architecture for multimodal capabilities.
+
+
 ## Ollama API Examples
 ### `POST /api/generate` - [Generate a completion](https://github.com/ollama/ollama/blob/main/docs/api.md#generate-a-completion)
 Generate a response for a given prompt with a provided model. This is a streaming endpoint, so there will be a series of responses. The final 

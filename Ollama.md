@@ -120,8 +120,7 @@ You should see `llava`:
 ```
 
 ### Bakllava
-An open-source model by SkunkworksAI that combines the [Mistral 7B](https://mistral.ai/news/announcing-mistral-7b) text generation model with the LLaVA 1.5 architecture for multimodal capabilities.
-
+An open-source multimodal large language model (LLM) capable of processing images and text. It combines a text-based LLM with a vision model. This means it can take both text and images as inputs and generate relevant text outputs. It is capable of tasks like describing an image, answering questions about an image, or generating captions for images.
 
 ## Ollama API Examples
 ### `POST /api/generate` - [Generate a completion](https://github.com/ollama/ollama/blob/main/docs/api.md#generate-a-completion)

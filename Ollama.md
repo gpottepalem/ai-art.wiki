@@ -86,11 +86,8 @@ $ http POST :50071/api/embed \
 - Generate a response for a given prompt with a provided model. This is a streaming endpoint, so there will be a series
   of responses. The final response object will include statistics and additional data from the request.
 
+# [Ollama multimodal models](https://ollama.com/blog/multimodal-models)
 
-
-## Llava
-An open-source, multimodal AI model that combines a vision encoder and a large language model to understand and 
-interact with both images and text.  
 Check once application starts up: http://localhost:11434/api/tags
 
 You should see `llava`:
@@ -119,8 +116,27 @@ You should see `llava`:
 }
 ```
 
-### Bakllava
+## Llava
+👍 **Image description** - very descriptive and mostly accurate.
+👎 **Short caption** - Doesn't follow instruction properly. Adds some hallucinations.
+👎 **Text Extraction** - Not complete, unable to recognize other languages at all.
+
+An open-source, multimodal AI model that combines a vision encoder and a large language model to understand and 
+interact with both images and text.  
+
+
+## Bakllava
+👍 **Image description** - very descriptive and mostly accurate.  
+👎 **Short caption** - Doesn't follow instruction properly. Adds some hallucinations.  
+👎 **Text Extraction ** - Not complete, unable to recognize other languages at all.  
+
 An open-source multimodal large language model (LLM) capable of processing images and text. It combines a text-based LLM with a vision model. This means it can take both text and images as inputs and generate relevant text outputs. It is capable of tasks like describing an image, answering questions about an image, or generating captions for images.
+
+## Google Gemma3
+🆗 **Image description** - Very short but accurate.  
+👍 **Short caption** - Accurate.  
+👍 **Text Extraction** - Mostly complete and accurate for English.  
+   Recognize and extracts Telugu text as well, but with some typos.  
 
 ## Ollama API Examples
 ### `POST /api/generate` - [Generate a completion](https://github.com/ollama/ollama/blob/main/docs/api.md#generate-a-completion)

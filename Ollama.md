@@ -28,7 +28,9 @@ in friendly conversation. Let me know if you have any questions related to techn
 $
 $ ollama run deepseek-r1:latest
 >>> /bye
-$ ollama stop deepseek-r1:latest 
+$ ollama run llama4:scout
+$ ollama stop llama4:scout // stop running model
+$ ollama rm llama4:scout   // uninstall model
 ```
 Mistral
 Mistral is one of the many [models supported by Ollama](https://ollama.com/search).

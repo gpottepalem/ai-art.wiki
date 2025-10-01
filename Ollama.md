@@ -127,7 +127,7 @@ interact with both images and text.
 ## Bakllava
 👍 **Image description** - very descriptive and mostly accurate.  
 👎 **Short caption** - Doesn't follow instruction properly. Adds some hallucinations.  
-👎 **Text Extraction ** - Not complete, unable to recognize other languages at all.  
+👎 **Text Extraction** - Not complete, unable to recognize other languages at all.  
 
 An open-source multimodal large language model (LLM) capable of processing images and text. It combines a text-based LLM with a vision model. This means it can take both text and images as inputs and generate relevant text outputs. It is capable of tasks like describing an image, answering questions about an image, or generating captions for images.
 
@@ -137,6 +137,11 @@ An open-source multimodal large language model (LLM) capable of processing image
 👍 **Text Extraction** - Mostly complete and accurate for English.  
    Recognize and extracts Telugu text as well, but with some typos.  
 
+## Llama 4 Scout
+It is large : 67GB. So, install it outside before starting the app.
+```
+ollama run llama4:scout
+```
 ## Ollama API Examples
 ### `POST /api/generate` - [Generate a completion](https://github.com/ollama/ollama/blob/main/docs/api.md#generate-a-completion)
 Generate a response for a given prompt with a provided model. This is a streaming endpoint, so there will be a series of responses. The final 

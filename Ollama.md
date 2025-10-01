@@ -1,4 +1,3 @@
-## Ollama
 An open-source, multimodal AI model that combines a vision encoder and a large language model to understand and 
 interact with both images and text.  
 

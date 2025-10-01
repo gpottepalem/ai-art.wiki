@@ -27,6 +27,8 @@ in friendly conversation. Let me know if you have any questions related to techn
 >>> /bye   /// Quit
 $
 $ ollama run deepseek-r1:latest
+>>> /bye
+$ ollama stop deepseek-r1:latest 
 ```
 Mistral
 Mistral is one of the many [models supported by Ollama](https://ollama.com/search).
@@ -138,10 +140,12 @@ An open-source multimodal large language model (LLM) capable of processing image
    Recognize and extracts Telugu text as well, but with some typos.  
 
 ## Llama 4 Scout
-It is large : 67GB. So, install it outside before starting the app.
+It is large : 67GB with 109B parameters. Install it outside before starting the app.  
 ```
 ollama run llama4:scout
 ```
+💣 It's not practical to run on a laptop with no GPUs and huge RAM. It require at least 96GB RAM.
+
 ## Ollama API Examples
 ### `POST /api/generate` - [Generate a completion](https://github.com/ollama/ollama/blob/main/docs/api.md#generate-a-completion)
 Generate a response for a given prompt with a provided model. This is a streaming endpoint, so there will be a series of responses. The final 

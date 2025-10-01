@@ -141,12 +141,19 @@ An open-source multimodal large language model (LLM) capable of processing image
 👍 **Text Extraction** - Mostly complete and accurate for English.  
    Recognize and extracts Telugu text as well, but with some typos.  
 
+## Qwen 2.5 VL - for Character recognition
+🆗 **Image description** - Very short but accurate.  
+👍 **Short caption** - Accurate.  
+👍👍 **Text Extraction** - Very accurate for English.  
+    👎 Recognizes Telugu and tries to extract, but does a lot of hallucinations. 
+
 ## Llama 4 Scout
 It is large : 67GB with 109B parameters. Install it outside before starting the app.  
 ```
 ollama run llama4:scout
 ```
 💣 It's not practical to run on a laptop with no GPUs and huge RAM. It require at least 96GB RAM.
+
 
 ## Ollama API Examples
 ### `POST /api/generate` - [Generate a completion](https://github.com/ollama/ollama/blob/main/docs/api.md#generate-a-completion)

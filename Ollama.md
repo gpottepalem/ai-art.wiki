@@ -116,9 +116,9 @@ You should see `llava`:
 ```
 
 ## Llava
-👍 **Image description** - very descriptive and mostly accurate.
-👎 **Short caption** - Doesn't follow instruction properly. Adds some hallucinations.
-👎 **Text Extraction** - Not complete, unable to recognize other languages at all.
+👍 **Image description** - very descriptive and mostly accurate.  
+👎 **Short caption** - Doesn't follow instruction properly. Adds some hallucinations.  
+👎 **Text Extraction** - Not complete, unable to recognize other languages at all.  
 
 An open-source, multimodal AI model that combines a vision encoder and a large language model to understand and 
 interact with both images and text.  

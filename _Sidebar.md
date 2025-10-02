@@ -1,4 +1,4 @@
-### [Home](https://github.com/gpottepalem/ai-art/wiki)
+## [Home](https://github.com/gpottepalem/ai-art/wiki)
 
 ## [Ollama](https://github.com/gpottepalem/ai-art/wiki/Ollama)
 * ### [Multimodal models](https://github.com/gpottepalem/ai-art/wiki/Multimodal-Models)

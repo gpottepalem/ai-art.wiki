@@ -29,7 +29,7 @@ The capabilities include:
 
 ## AI Terminology
 [TODO]
-### Model parameters
+### Modal parameters
 Affect response created. Temperature, Top K, Top P, frequency penalty, presence penalty are considered in choosing the next token.
 Maximum token controls the length of the response.
 

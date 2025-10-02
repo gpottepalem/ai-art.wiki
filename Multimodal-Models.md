@@ -1,3 +1,15 @@
+Contents
+=================
+<!-- TOC start (generated with https://github.com/derlin/bitdowntoc) -->
+
+- [Ollama multimodal models](#ollama-multimodal-models)
+   * [Llava](#llava)
+   * [Bakllava](#bakllava)
+   * [Google Gemma3](#google-gemma3)
+   * [Qwen 2.5 VL - for Character recognition](#qwen-25-vl-for-character-recognition)
+   * [Llama 4 Scout](#llama-4-scout)
+
+<!-- TOC end -->
 # [Ollama multimodal models](https://ollama.com/blog/multimodal-models)
 
 > [!NOTE]
@@ -65,3 +77,4 @@ ollama run llama4:scout
 > [!CAUTION]
 > It is large : 67GB with 109B parameters. Install it outside before starting the app. 
 > 💣 It's not practical to run on a laptop with no GPUs and huge RAM. It require at least 96GB RAM.
+

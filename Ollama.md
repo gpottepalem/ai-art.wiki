@@ -1,5 +1,3 @@
-Contents
-====
 <!-- TOC start (generated with https://github.com/derlin/bitdowntoc) -->
 
 - [Ollama (optional)](#ollama-optional)
@@ -7,26 +5,26 @@ Contents
       + [Install & Run Mistral](#install-run-mistral)
    * [Spring AI & Ollama](#spring-ai-ollama)
       + [Mistral](#mistral)
-   * [Ollama API Examples](#ollama-api-examples)  
-         - [`POST /api/generate` - Generate a completion](#post-apigenerate-generate-a-completion)  
-         - [`POST /api/chat` - Generate a chat completion](#post-apichat-generate-a-chat-completion)  
-         - [`POST /api/create` - Create Model](#post-apicreate-create-model)  
-         - [`GET /api/list` - List Local Models](#get-apilist-list-local-models)  
-         - [`POST /api/show` - Show Model Information](#post-apishow-show-model-information)  
-         - [`GET /api/ps` - List Running Models](#get-apips-list-running-models)  
-         - [`GET /api/version` - Get Ollama Version](#get-apiversion-get-ollama-version)  
-         - [`POST /api/copy` - Copy Model](#post-apicopy-copy-model)  
-         - [Delete, Pull, Push, Generate Embeddings,](#delete-pull-push-generate-embeddings)  
+   * [Ollama API Examples](#ollama-api-examples)
+         - [`POST /api/generate` - Generate a completion](#post-apigenerate-generate-a-completion)
+         - [`POST /api/chat` - Generate a chat completion](#post-apichat-generate-a-chat-completion)
+         - [`POST /api/create` - Create Model](#post-apicreate-create-model)
+         - [`GET /api/list` - List Local Models](#get-apilist-list-local-models)
+         - [`POST /api/show` - Show Model Information](#post-apishow-show-model-information)
+         - [`GET /api/ps` - List Running Models](#get-apips-list-running-models)
+         - [`GET /api/version` - Get Ollama Version](#get-apiversion-get-ollama-version)
+         - [`POST /api/copy` - Copy Model](#post-apicopy-copy-model)
+         - [Delete, Pull, Push, Generate Embeddings,](#delete-pull-push-generate-embeddings)
    * [Ollama embeddings](#ollama-embeddings)
 
 <!-- TOC end -->
----
-
 
 An open-source, multimodal AI model that combines a vision encoder and a large language model to understand and 
 interact with both images and text.  
 
+<!-- TOC --><a name="ollama-optional"></a>
 # Ollama (optional)
+<!-- TOC --><a name="installation"></a>
 ## [Installation](https://gptforwork.com/help/ai-models/custom-endpoints/set-up-ollama-on-macos)
 [Download](https://ollama.com/download) and install Ollama.  
 
@@ -35,6 +33,7 @@ Verify
 $ curl http://localhost:11434
 Ollama is running
 ```
+<!-- TOC --><a name="install-run-mistral"></a>
 ### Install & Run Mistral
 ```
 $ ollama list
@@ -56,8 +55,10 @@ $ ollama run llama4:scout
 $ ollama stop llama4:scout // stop running model
 $ ollama rm llama4:scout   // uninstall model
 ```
+<!-- TOC --><a name="spring-ai-ollama"></a>
 ## [Spring AI & Ollama](https://spring.io/blog/2024/10/22/leverage-the-power-of-45k-free-hugging-face-models-with-spring-ai-and-ollama)
 
+<!-- TOC --><a name="mistral"></a>
 ### Mistral
 Mistral is one of the many [models supported by Ollama](https://ollama.com/search).  
 It is the default model if the property (`spring.ai.ollama.chat.options.model`) is not specified in applicaion.properties/yml
@@ -86,13 +87,16 @@ spring.ai.ollama.init.timeout=60s
 spring.ai.ollama.init.max-retries=1
 ```
 
+<!-- TOC --><a name="ollama-api-examples"></a>
 ## [Ollama API](https://github.com/ollama/ollama/blob/main/docs/api.md#generate-embeddings) Examples
+<!-- TOC --><a name="post-apigenerate-generate-a-completion"></a>
 #### `POST /api/generate` - [Generate a completion](https://github.com/ollama/ollama/blob/main/docs/api.md#generate-a-completion)
 Generate a response for a given prompt with a provided model. This is a streaming endpoint, so there will be a series of responses. The final 
 response object will include statistics and additional data from the request.
 
 [Generate API Request Examples](OLLAMA-GENERATE.md)
 
+<!-- TOC --><a name="post-apichat-generate-a-chat-completion"></a>
 #### `POST /api/chat` - [Generate a chat completion](https://github.com/ollama/ollama/blob/main/docs/api.md#generate-a-chat-completion)
 Generate the next message in a chat with a provided model. This is a streaming endpoint, so there will be a series of 
 responses. Streaming can be disabled using "stream": false. The final response object will include statistics and 
@@ -101,18 +105,26 @@ additional data from the request.
  - tool/function calling - list of `tools` can be specified with `type` like `function`
  - structured output with `formt`
 
+<!-- TOC --><a name="post-apicreate-create-model"></a>
 #### `POST /api/create` - [Create Model](https://github.com/ollama/ollama/blob/main/docs/api.md#create-a-model)
+<!-- TOC --><a name="get-apilist-list-local-models"></a>
 #### `GET /api/list` - [List Local Models](https://github.com/ollama/ollama/blob/main/docs/api.md#list-local-models)
 `curl http://localhost:11434/api/tags`
+<!-- TOC --><a name="post-apishow-show-model-information"></a>
 #### `POST /api/show` - [Show Model Information](https://github.com/ollama/ollama/blob/main/docs/api.md#show-model-information)
 `curl http://localhost:11434/api/show`
+<!-- TOC --><a name="get-apips-list-running-models"></a>
 #### `GET /api/ps` - [List Running Models](https://github.com/ollama/ollama/blob/main/docs/api.md#list-running-models)
 `curl http://localhost:11434/api/ps`
+<!-- TOC --><a name="get-apiversion-get-ollama-version"></a>
 #### `GET /api/version` - [Get Ollama Version](https://github.com/ollama/ollama/blob/main/docs/api.md#version)
 `curl http://localhost:11434/api/ps`
+<!-- TOC --><a name="post-apicopy-copy-model"></a>
 #### `POST /api/copy` - [Copy Model](https://github.com/ollama/ollama/blob/main/docs/api.md#copy-a-model)
+<!-- TOC --><a name="delete-pull-push-generate-embeddings"></a>
 #### Delete, Pull, Push, [Generate Embeddings](https://github.com/ollama/ollama/blob/main/docs/api.md#generate-embedding),
 
+<!-- TOC --><a name="ollama-embeddings"></a>
 ## [Ollama embeddings](https://docs.spring.io/spring-ai/reference/api/embeddings/ollama-embeddings.html)
 With Ollama you can not only various models locally, but also generated embeddings from them.
 An embedding is a vector (list) of floating point numbers. The distance between two vectors

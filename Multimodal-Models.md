@@ -71,7 +71,7 @@ An open-source multimodal large language model (LLM) capable of processing image
 
 <!-- TOC --><a name="qwen-25-vl-for-character-recognition"></a>
 ### [Qwen 2.5 VL](https://ollama.com/library/qwen2.5vl) - for Character recognition
-💙 **Image description** - Very short but accurate.  
+💙 **Image description** - Short but HIGHLY accurate.  
 👍💙 heart: **Short caption** - Highly Accurate, it even recognizes the media of the painting 😄 .  
 👍💙 **Text Extraction** - Very accurate for English.  
     👎 Recognizes Telugu and tries to extract, but does a lot of hallucinations. 

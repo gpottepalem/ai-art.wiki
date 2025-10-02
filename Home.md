@@ -16,7 +16,7 @@ Table of Contents
 ## What is AI Art?
 **Ai Art** is an exploration of leveraging AI capabilities in my Art world.
 The capabilities include:
-*  Chat - text-to-text, text-to-image etc.
+*  Chat - text-to-text, image-to-text etc.
 *  RAG
 *  Tooling
 *  MCP 

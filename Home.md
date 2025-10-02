@@ -1,5 +1,17 @@
-Ai Art is an exploration of leveraging AI capabilities in my Art world.  
+**Ai Art** is an exploration of leveraging AI capabilities in my Art world.  
 
+Table of Contents
+=================
+<!-- TOC start (generated with https://github.com/derlin/bitdowntoc) -->
+
+   * [Useful links](#useful-links)
+- [AI Terminology](#ai-terminology)
+   * [Model parameters](#model-parameters)
+   * [Context window](#context-window)
+   * [Tools](#tools)
+
+<!-- TOC end -->
+---
 The capabilities include:
 *  Chat - text-to-text, text-to-image etc.
 *  RAG

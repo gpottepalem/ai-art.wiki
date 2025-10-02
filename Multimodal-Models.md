@@ -10,6 +10,8 @@ Contents
    * [Llama 4 Scout](#llama-4-scout)
 
 <!-- TOC end -->
+
+<!-- TOC --><a name="ollama-multimodal-models"></a>
 ## [Ollama multimodal models](https://ollama.com/blog/multimodal-models)
 
 > [!NOTE]
@@ -42,6 +44,7 @@ You should see `llava` for example, if you have llava set as the ollama model in
 }
 ```
 
+<!-- TOC --><a name="llava"></a>
 ### [Llava](https://ollama.com/library/llava)
 👍 **Image description** - very descriptive and mostly accurate.  
 👎 **Short caption** - Doesn't follow instruction properly. Adds some hallucinations.  
@@ -51,6 +54,7 @@ An open-source, multimodal AI model that combines a vision encoder and a large l
 interact with both images and text.  
 
 
+<!-- TOC --><a name="bakllava"></a>
 ### [Bakllava](https://ollama.com/library/bakllava)
 👍 **Image description** - very descriptive and mostly accurate.  
 👎 **Short caption** - Doesn't follow instruction properly. Adds some hallucinations.  
@@ -58,18 +62,21 @@ interact with both images and text.
 
 An open-source multimodal large language model (LLM) capable of processing images and text. It combines a text-based LLM with a vision model. This means it can take both text and images as inputs and generate relevant text outputs. It is capable of tasks like describing an image, answering questions about an image, or generating captions for images.
 
+<!-- TOC --><a name="google-gemma3"></a>
 ### [Google Gemma3](https://deepmind.google/models/gemma/gemma-3/)
 🆗 **Image description** - Very short but accurate.  
 👍 **Short caption** - Accurate.  
 👍 **Text Extraction** - Mostly complete and accurate for English.  
    Recognize and extracts Telugu text as well, but with some typos.  
 
+<!-- TOC --><a name="qwen-25-vl-for-character-recognition"></a>
 ### [Qwen 2.5 VL](https://ollama.com/library/qwen2.5vl) - for Character recognition
 🆗 **Image description** - Very short but accurate.  
 👍 **Short caption** - Accurate.  
 👍👍 **Text Extraction** - Very accurate for English.  
     👎 Recognizes Telugu and tries to extract, but does a lot of hallucinations. 
 
+<!-- TOC --><a name="llama-4-scout"></a>
 ### [Llama 4 Scout](https://ollama.com/library/llama4:scout)
 ```
 ollama run llama4:scout

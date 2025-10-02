@@ -1,3 +1,28 @@
+Table of Contents
+=================
+<!-- TOC start (generated with https://github.com/derlin/bitdowntoc) -->
+
+- [Ollama (optional)](#ollama-optional)
+   * [Installation](#installation)
+      + [Install & Run Mistral](#install-run-mistral)
+   * [Spring AI & Ollama](#spring-ai-ollama)
+      + [Mistral](#mistral)
+   * [Ollama API Examples](#ollama-api-examples)  
+         - [`POST /api/generate` - Generate a completion](#post-apigenerate-generate-a-completion)  
+         - [`POST /api/chat` - Generate a chat completion](#post-apichat-generate-a-chat-completion)  
+         - [`POST /api/create` - Create Model](#post-apicreate-create-model)  
+         - [`GET /api/list` - List Local Models](#get-apilist-list-local-models)  
+         - [`POST /api/show` - Show Model Information](#post-apishow-show-model-information)  
+         - [`GET /api/ps` - List Running Models](#get-apips-list-running-models)  
+         - [`GET /api/version` - Get Ollama Version](#get-apiversion-get-ollama-version)  
+         - [`POST /api/copy` - Copy Model](#post-apicopy-copy-model)  
+         - [Delete, Pull, Push, Generate Embeddings,](#delete-pull-push-generate-embeddings)  
+   * [Ollama embeddings](#ollama-embeddings)
+
+<!-- TOC end -->
+---
+
+
 An open-source, multimodal AI model that combines a vision encoder and a large language model to understand and 
 interact with both images and text.  
 

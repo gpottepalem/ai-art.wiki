@@ -10,7 +10,7 @@ Contents
    * [Llama 4 Scout](#llama-4-scout)
 
 <!-- TOC end -->
-# [Ollama multimodal models](https://ollama.com/blog/multimodal-models)
+## [Ollama multimodal models](https://ollama.com/blog/multimodal-models)
 
 > [!NOTE]
 > Check once Spring AI application starts up for modals: http://localhost:11434/api/tags
@@ -42,7 +42,7 @@ You should see `llava` for example, if you have llava set as the ollama model in
 }
 ```
 
-## [Llava](https://ollama.com/library/llava)
+### [Llava](https://ollama.com/library/llava)
 👍 **Image description** - very descriptive and mostly accurate.  
 👎 **Short caption** - Doesn't follow instruction properly. Adds some hallucinations.  
 👎 **Text Extraction** - Not complete, unable to recognize other languages at all.  
@@ -51,26 +51,26 @@ An open-source, multimodal AI model that combines a vision encoder and a large l
 interact with both images and text.  
 
 
-## [Bakllava](https://ollama.com/library/bakllava)
+### [Bakllava](https://ollama.com/library/bakllava)
 👍 **Image description** - very descriptive and mostly accurate.  
 👎 **Short caption** - Doesn't follow instruction properly. Adds some hallucinations.  
 👎 **Text Extraction** - Not complete, unable to recognize other languages at all.  
 
 An open-source multimodal large language model (LLM) capable of processing images and text. It combines a text-based LLM with a vision model. This means it can take both text and images as inputs and generate relevant text outputs. It is capable of tasks like describing an image, answering questions about an image, or generating captions for images.
 
-## [Google Gemma3](https://deepmind.google/models/gemma/gemma-3/)
+### [Google Gemma3](https://deepmind.google/models/gemma/gemma-3/)
 🆗 **Image description** - Very short but accurate.  
 👍 **Short caption** - Accurate.  
 👍 **Text Extraction** - Mostly complete and accurate for English.  
    Recognize and extracts Telugu text as well, but with some typos.  
 
-## [Qwen 2.5 VL](https://ollama.com/library/qwen2.5vl) - for Character recognition
+### [Qwen 2.5 VL](https://ollama.com/library/qwen2.5vl) - for Character recognition
 🆗 **Image description** - Very short but accurate.  
 👍 **Short caption** - Accurate.  
 👍👍 **Text Extraction** - Very accurate for English.  
     👎 Recognizes Telugu and tries to extract, but does a lot of hallucinations. 
 
-## [Llama 4 Scout](https://ollama.com/library/llama4:scout)
+### [Llama 4 Scout](https://ollama.com/library/llama4:scout)
 ```
 ollama run llama4:scout
 ```

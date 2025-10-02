@@ -1,8 +1,9 @@
 # [Ollama multimodal models](https://ollama.com/blog/multimodal-models)
 
-Check once Spring AI application starts up for modals: http://localhost:11434/api/tags
+> [!NOTE]
+> Check once Spring AI application starts up for modals: http://localhost:11434/api/tags
 
-You should see `llava`:
+You should see `llava` for example:
 ```shell
 {
   "models": [

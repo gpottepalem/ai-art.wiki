@@ -1,5 +1,5 @@
 Contents
-=================
+=
 <!-- TOC start (generated with https://github.com/derlin/bitdowntoc) -->
 
 - [Ollama multimodal models](#ollama-multimodal-models)

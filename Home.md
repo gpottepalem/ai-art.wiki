@@ -1,7 +1,7 @@
 Welcome to Wiki.  
 
-Table of Contents
-=================
+Contents
+====
 <!-- TOC start (generated with https://github.com/derlin/bitdowntoc) -->
 
    * [What is AI Art?](#what-is-ai-art)

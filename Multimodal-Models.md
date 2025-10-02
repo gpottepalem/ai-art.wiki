@@ -3,7 +3,8 @@
 > [!NOTE]
 > Check once Spring AI application starts up for modals: http://localhost:11434/api/tags
 
-You should see `llava` for example:
+You should see `llava` for example, if you have llava set as the ollama model in `application.properties/yml`  
+(e.g. `spring.ai.ollama.chat.options.model=llava:latest`) :
 ```shell
 {
   "models": [

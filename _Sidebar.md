@@ -5,4 +5,4 @@
 
 ## [Prompt Engineering](https://github.com/gpottepalem/ai-art/wiki/Prompt-Engineering)
 ## [RAG](https://github.com/gpottepalem/ai-art/wiki/RAG)
-## [MinIO - Object Storage](https://github.com/gpottepalem/ai-art/wiki/RAG)
+## [MinIO - Object Storage](https://github.com/gpottepalem/ai-art/wiki/MinIO)

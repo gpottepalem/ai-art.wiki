@@ -23,12 +23,12 @@ An open-source, multimodal AI model that combines a vision encoder and a large l
 interact with both images and text.  
 
 <!-- TOC --><a name="ollama-optional"></a>
-# Ollama (optional)
+# 🤖 Ollama (optional)
 <!-- TOC --><a name="installation"></a>
-## [Installation](https://gptforwork.com/help/ai-models/custom-endpoints/set-up-ollama-on-macos)
+## ️️🛠️ [Installation](https://gptforwork.com/help/ai-models/custom-endpoints/set-up-ollama-on-macos)
 [Download](https://ollama.com/download) and install Ollama.  
 
-Verify
+🔦 Verify
 ```
 $ curl http://localhost:11434
 Ollama is running
@@ -56,7 +56,7 @@ $ ollama stop llama4:scout // stop running model
 $ ollama rm llama4:scout   // uninstall model
 ```
 <!-- TOC --><a name="spring-ai-ollama"></a>
-## [Spring AI & Ollama](https://spring.io/blog/2024/10/22/leverage-the-power-of-45k-free-hugging-face-models-with-spring-ai-and-ollama)
+## ✨ 🤖 [Spring AI & Ollama](https://spring.io/blog/2024/10/22/leverage-the-power-of-45k-free-hugging-face-models-with-spring-ai-and-ollama)
 
 <!-- TOC --><a name="mistral"></a>
 ### Mistral
@@ -88,7 +88,7 @@ spring.ai.ollama.init.max-retries=1
 ```
 
 <!-- TOC --><a name="ollama-api-examples"></a>
-## [Ollama API](https://github.com/ollama/ollama/blob/main/docs/api.md#generate-embeddings) Examples
+## 🤖 [Ollama API](https://github.com/ollama/ollama/blob/main/docs/api.md#generate-embeddings) Examples
 <!-- TOC --><a name="post-apigenerate-generate-a-completion"></a>
 #### `POST /api/generate` - [Generate a completion](https://github.com/ollama/ollama/blob/main/docs/api.md#generate-a-completion)
 Generate a response for a given prompt with a provided model. This is a streaming endpoint, so there will be a series of responses. The final 

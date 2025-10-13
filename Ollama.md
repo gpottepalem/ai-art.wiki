@@ -125,7 +125,7 @@ additional data from the request.
 #### Delete, Pull, Push, [Generate Embeddings](https://github.com/ollama/ollama/blob/main/docs/api.md#generate-embedding),
 
 <!-- TOC --><a name="ollama-embeddings"></a>
-## [Ollama embeddings](https://docs.spring.io/spring-ai/reference/api/embeddings/ollama-embeddings.html)
+## 🤖 [Ollama embeddings](https://docs.spring.io/spring-ai/reference/api/embeddings/ollama-embeddings.html)
 With Ollama you can not only various models locally, but also generated embeddings from them.
 An embedding is a vector (list) of floating point numbers. The distance between two vectors
 measures their relatedness. Small distances suggest high relatedness and large distances suggest

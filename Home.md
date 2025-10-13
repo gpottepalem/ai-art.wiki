@@ -13,7 +13,7 @@ Contents
 
 <!-- TOC end -->
 ---
-## What is AI Art?
+## 🎨 What is AI Art?
 **Ai Art** is an exploration of leveraging AI capabilities in my Art world.
 The capabilities include:
 *  Chat - text-to-text, image-to-text etc.
@@ -21,13 +21,13 @@ The capabilities include:
 *  Tooling
 *  MCP 
 
-## Useful links
+## 🔗 Useful links
 * [Spring AI](https://github.com/spring-projects/spring-ai)
 * [Spring Boot](https://github.com/spring-projects/spring-boot)
 * [Spring Modulith](https://github.com/spring-projects/spring-modulith)
 * [Ollama API](https://github.com/ollama/ollama/blob/main/docs/api.md#generate-a-completion)
 
-## AI Terminology
+## ✨ AI Terminology
 [TODO]
 ### Modal parameters
 Affect response created. Temperature, Top K, Top P, frequency penalty, presence penalty are considered in choosing the next token.
@@ -37,4 +37,4 @@ Maximum token controls the length of the response.
 * Context is important
 * Memory
 
-### Tools
+### 🛠️ Tools

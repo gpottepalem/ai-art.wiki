@@ -36,6 +36,7 @@ The latest version as of this writing (Nov 8, 2025) : 0.12.10
 ```
 $ ollama -v
 ollama version is 0.12.10
+
 $ curl http://localhost:11434
 Ollama is running
 ```

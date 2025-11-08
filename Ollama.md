@@ -27,6 +27,10 @@ interact with both images and text.
 <!-- TOC --><a name="installation"></a>
 ## ️️🛠️ [Installation](https://gptforwork.com/help/ai-models/custom-endpoints/set-up-ollama-on-macos)
 [Download](https://ollama.com/download) and install Ollama.  
+Mac - To run, find Ollama in Applications and double click.
+To kill use activity monitor find process id and kill -9 <pid>
+
+The latest version as of this writing (Nov 8, 2025) : 0.12.10
 
 🔦 Verify
 ```
@@ -54,6 +58,11 @@ $ ollama run deepseek-r1:latest
 $ ollama run llama4:scout
 $ ollama stop llama4:scout // stop running model
 $ ollama rm llama4:scout   // uninstall model
+```
+
+### Install & Run Qwen
+```
+$ ollama run qwen3-vl
 ```
 <!-- TOC --><a name="spring-ai-ollama"></a>
 ## ✨ 🤖 [Spring AI & Ollama](https://spring.io/blog/2024/10/22/leverage-the-power-of-45k-free-hugging-face-models-with-spring-ai-and-ollama)

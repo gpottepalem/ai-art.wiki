@@ -28,8 +28,10 @@ interact with both images and text.
 ## ️️🛠️ [Installation](https://gptforwork.com/help/ai-models/custom-endpoints/set-up-ollama-on-macos)
 [Download](https://ollama.com/download) and install Ollama.  
 
-**Run on Mac OS** - Find Ollama in `Applications` and double click.  
+**🏃‍♂️‍➡️ Run on Mac OS** - Find Ollama in `Applications` and double click.  
 To kill use `Activity Monitor`, find process id and `kill -9 <pid>`
+> 💁‍♂️ If you download newer version of Ollama and if you have it running, you may need to kill it in order to copy newer version to Applications.
+
 
 The latest version as of this writing (Nov 8, 2025) : 0.12.10
 

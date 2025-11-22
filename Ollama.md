@@ -89,7 +89,8 @@ $ ollama rm llama4:scout
 ```
 
 ### Qwen
-[TODO]
+Qwen is a series of LLMs developed by Alibaba. Qwen models can understand and analyze natural language and multimodal data, such as image and video.
+
 ```
 # Install and run
 $ ollama run qwen3-vl

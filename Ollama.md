@@ -166,6 +166,7 @@ additional data from the request.
 
 <!-- TOC --><a name="ollama-embeddings"></a>
 ## 🤖 [Ollama embeddings](https://docs.spring.io/spring-ai/reference/api/embeddings/ollama-embeddings.html)
+[TODO]
 With Ollama you can not only run various models locally, but also generate embeddings from them.  
 
 An embedding is a mathematical representation, in other words, a vector (list) of floating point numbers representing the given text or document. The distance between two vectors measures their relatedness. Small distances suggest high relatedness and large distances suggest

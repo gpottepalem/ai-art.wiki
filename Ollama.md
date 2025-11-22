@@ -85,8 +85,10 @@ $ ollama stop llama4:scout
 $ ollama rm llama4:scout
 ```
 
-### Install & Run Qwen
+### Qwen
+[TODO]
 ```
+# Install and run
 $ ollama run qwen3-vl
 ```
 <!-- TOC --><a name="spring-ai-ollama"></a>

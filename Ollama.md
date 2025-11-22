@@ -114,11 +114,10 @@ org.springframework.ai.retry.NonTransientAiException: HTTP 404 - {"error":"model
 > `ERROR: java.lang.IllegalStateException: No primary or single unique constructor found for interface org.springframework.web.server.ServerWebExchange`
 
 The Spring AI Ollama integration can automatically pull unavailable models for both chat completion and embedding models.
-The docker compose will start ollama and Spring boot pulls Mistral the very first time, the pull implicitly runs it too.  
-Add the following properties in application.properties:
+The docker compose will start `ollama`. Spring boot pulls the default model:Mistral, or the overwritten model the very first time when the application is started, the pull implicitly runs it too. But it adds latency to the application startup. In order to avoid that, the application's required models(s) can be pulled in advance and set the property `pull-model-strategy` appropriately `when_missing` or `always` (default: `never`). There are also additional properties that can be set. The following is an example of properties in `application.properties`:
 ```
 # ollama
-spring.ai.ollama.init.pull-model-strategy=always
+spring.ai.ollama.init.pull-model-strategy=when_missing
 spring.ai.ollama.init.timeout=60s
 spring.ai.ollama.init.max-retries=1
 ```

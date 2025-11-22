@@ -37,11 +37,26 @@ The latest version as of this writing (Nov 8, 2025) : 0.12.10
 
 🔦 Verify
 ```
+# Check version
 $ ollama -v
 ollama version is 0.12.10
 
+# Check if running
 $ curl http://localhost:11434
 Ollama is running
+
+# Models installed
+$ curl http://localhost:11434/api/tags
+$ http http://localhost:11434/api/tags -b
+
+# List models installed
+$ ollama list
+
+# Pull a model e.g. Gemma 2B, Mistral 7B
+$ ollama pull gemma:2b
+$ ollama pull mistral:7b
+
+# 
 ```
 <!-- TOC --><a name="install-run-mistral"></a>
 ### Install & Run Mistral

@@ -100,8 +100,9 @@ $ ollama run qwen3-vl
 
 <!-- TOC --><a name="mistral"></a>
 ### Mistral
+Mistral is the default model if the property (`spring.ai.ollama.chat.options.model`) is not specified in `applicaion.properties`/`application.yml`.
 Mistral is one of the many [models supported by Ollama](https://ollama.com/search).  
-It is the default model if the property (`spring.ai.ollama.chat.options.model`) is not specified in applicaion.properties/yml
+
 
 > [!NOTE]
 > **Gotcha**

@@ -2,7 +2,7 @@
 
 - [Ollama (optional)](#ollama-optional)
    * [Installation](#installation)
-      + [Install & Run Mistral](#install-run-mistral)
+      + [Install & Run](#install-run)
    * [Spring AI & Ollama](#spring-ai-ollama)
       + [Mistral](#mistral)
    * [Ollama API Examples](#ollama-api-examples)
@@ -49,21 +49,22 @@ Ollama is running
 $ curl http://localhost:11434/api/tags
 $ http http://localhost:11434/api/tags -b
 
+```
+<!-- TOC --><a name="install-run"></a>
+### Install & Run
+```
 # List models installed
 $ ollama list
+NAME    ID    SIZE    MODIFIED
 
 # Pull a model e.g. Gemma 2B, Mistral 7B
 $ ollama pull gemma:2b
 $ ollama pull mistral:7b
-```
-<!-- TOC --><a name="install-run-mistral"></a>
-### Install & Run Mistral
-```
-$ ollama list
-NAME    ID    SIZE    MODIFIED
 $ ollama pull mistral
 ...
 success
+
+# Run model
 $ ollama run mistral
 >>> My name is Giri
  Hello Giri! How can I help you today? Is there a specific question or topic you'd like to discuss or learn about? I'm here to provide information, answer questions, and engage
@@ -71,12 +72,17 @@ in friendly conversation. Let me know if you have any questions related to techn
 
 >>> /?     /// Help
 >>> /bye   /// Quit
-$
+
+# Install and run a model
 $ ollama run deepseek-r1:latest
 >>> /bye
 $ ollama run llama4:scout
-$ ollama stop llama4:scout // stop running model
-$ ollama rm llama4:scout   // uninstall model
+
+# Stop running model
+$ ollama stop llama4:scout
+
+# Uninstall a model
+$ ollama rm llama4:scout
 ```
 
 ### Install & Run Qwen

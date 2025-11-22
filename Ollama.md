@@ -2,7 +2,7 @@
 
 - [Ollama (optional)](#ollama-optional)
    * [Installation](#installation)
-      + [Install & Run](#install-run)
+      + [Install & Run](#install-run-models)
    * [Spring AI & Ollama](#spring-ai-ollama)
       + [Mistral](#mistral)
    * [Ollama API Examples](#ollama-api-examples)
@@ -53,8 +53,8 @@ $ curl http://localhost:11434/api/tags
 $ http http://localhost:11434/api/tags -b
 
 ```
-<!-- TOC --><a name="install-run"></a>
-### Install & Run
+<!-- TOC --><a name="install-run-models"></a>
+### List, Install and Run Models
 ```
 # List models installed
 $ ollama list

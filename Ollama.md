@@ -55,8 +55,6 @@ $ ollama list
 # Pull a model e.g. Gemma 2B, Mistral 7B
 $ ollama pull gemma:2b
 $ ollama pull mistral:7b
-
-# 
 ```
 <!-- TOC --><a name="install-run-mistral"></a>
 ### Install & Run Mistral

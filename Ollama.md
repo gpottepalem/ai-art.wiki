@@ -166,11 +166,12 @@ additional data from the request.
 
 <!-- TOC --><a name="ollama-embeddings"></a>
 ## 🤖 [Ollama embeddings](https://docs.spring.io/spring-ai/reference/api/embeddings/ollama-embeddings.html)
-[TODO]
+[TODO]  
 With Ollama you can not only run various models locally, but also generate embeddings from them.  
 
 An embedding is a mathematical representation, in other words, a vector (list) of floating point numbers representing the given text or document. The distance between two vectors measures their relatedness. Small distances suggest high relatedness and large distances suggest
 low relatedness.  
+
 [Embeddings API](https://github.com/ollama/ollama/blob/main/docs/api.md#generate-embeddings)  
 E.g.
 Check your Docker for Ollama running port (random) 50071:11434. http://localhost:50071/

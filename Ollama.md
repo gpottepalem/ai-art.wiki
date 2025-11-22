@@ -23,8 +23,11 @@ An open-source, multimodal AI model that combines a vision encoder and a large l
 interact with both images and text.  
 
 <!-- TOC --><a name="ollama-optional"></a>
+
 # 🤖 Ollama (optional)
 <!-- TOC --><a name="installation"></a>
+[Ollama](https://ollama.com) is a tool that enables to run several open-source LLMs locally. Open-source LLMs are free.
+
 ## ️️🛠️ [Installation](https://gptforwork.com/help/ai-models/custom-endpoints/set-up-ollama-on-macos)
 [Download](https://ollama.com/download) and install Ollama.  
 
